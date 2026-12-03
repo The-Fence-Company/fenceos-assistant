@@ -35,7 +35,7 @@ Gather these from the user in writing. Do not invent any of them.
 - Locations that should offer the products.
 - Supplier spreadsheets with the supplier name, the pricing basis (per unit, per package, or per line), and package counts for anything sold by the box or bundle. If they have no current price sheet, or it is missing materials this run needs, offer to look for supplier invoices and quotes in their email instead (Phase A step 1).
 - How the crew builds it, per family and per color. Posts: size, wall (for example DQ40 or Schedule 40), length at each height, driven or concreted and how many bags. Infill: fabric gauge and mesh, or picket size and count per section. Gates: kit or parts, what one leaf is made of, and what the kit already includes. Never copy these from another family.
-- Base cost per section including materials and direct labor, and either a retail price or a target margin. Margin can differ by family; ask. Labor comes from the owner as sections per man-hour and an hourly cost.
+- Base cost per section including materials and direct labor, and either a retail price or a target margin. Margin can differ by family; ask. Labor is sections per man-hour and a loaded hourly cost. When FenceOS Intelligence is connected, propose both from this company's completed Operator jobs ([labor from Operator](references/labor-from-operator.md)) and have the owner confirm or change them; otherwise ask the owner.
 - Which posts the base cost counts. Many owners count one section plus one line post and carry end, corner, and gate posts elsewhere; show what including them would add and let the owner choose.
 - Direct labor per section the owner allows, if they know it. Optional; it sharpens the base cost check in Phase D.
 - Expected sample quantities for verification: a labeled sample run (length, corners, ends, gates) and the post, rail, picket, and concrete counts the customer expects. Without this, the sample review proves only that the sample ran.
@@ -243,6 +243,7 @@ Each line says what to do instead. Where the owner is being turned down, the wor
 
 - [verification](references/verification.md): what counts as verified, publishing and revisions, the practice run.
 - [base cost check](references/base-cost-check.md): Base Cost per Section against BOM materials.
+- [labor from Operator](references/labor-from-operator.md): proposing sections per man-hour and loaded hourly cost from completed Operator jobs.
 - [getting started paths](references/getting-started-paths.md): what each setup step covers, fast track and full build.
 - [field lessons](references/field-lessons.md): draft loss, Advanced Editor traps, recipe math mistakes, heights, gates. Read before a long run.
 - [coverage check](references/coverage-check.md): what Products sells against what the BOM covers.
