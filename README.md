@@ -2,7 +2,7 @@
 
 FenceOS Assistant helps a fence company set up products, prices and bills of materials through its signed-in browser. An optional finance module helps with Matrix budgets and Cash Copilot plans when you request it. You sign in, confirm the business and approve each exact batch before it changes anything.
 
-This package is **Assistant 0.3.4**, with **FenceOS setup 0.7.5** and **Matrix / Cash Copilot setup 3.4**. Verify these versions in your installed copy and start a new session after updating.
+This package is **Assistant 0.3.5**, with **FenceOS setup 0.7.5** and **Matrix / Cash Copilot setup 3.4**. Verify these versions in your installed copy and start a new session after updating.
 
 This GitHub package is distributed separately from OpenAI's official directory. Official directory review and clean Windows/client browser acceptance remain unverified. Confirm the actual reviewed public release commit before installing.
 
@@ -30,7 +30,7 @@ Installing the package does not start finance during FenceOS setup, enable Cash,
 
 ## Product boundaries
 
-Optional **FenceOS Intelligence** reads approved business summaries and recent customer conversations, with phone numbers and email addresses masked, through OAuth. The build prepared for OpenAI's plugin directory declares the FenceOS Intelligence connector; this GitHub package does not, and you add it separately. Either way it needs company eligibility, an Org Admin or Super Admin role and a personal grant. The [guide](docs/private-install.md#connect-read-only-intelligence) preserves dated pilot evidence and unresolved saved-reply limits. Intelligence cannot substitute for browser setup.
+Optional **FenceOS Intelligence** reads approved business summaries and recent customer conversations, with phone numbers and email addresses masked, through OAuth. The Claude package declares the FenceOS Intelligence connector, so after installing the plugin you connect it from the plugin's **Connectors** tab instead of pasting the server address. The build prepared for OpenAI's plugin directory also declares it; the Codex package here does not, and you add it separately. Either way it needs company eligibility, an Org Admin or Super Admin role and a personal grant. The [guide](docs/private-install.md#connect-read-only-intelligence) preserves dated pilot evidence and unresolved saved-reply limits. Intelligence cannot substitute for browser setup.
 
 Communicator setup and daily sales review are outside this package. FenceOS setup never changes accepted quotes, sold jobs, payments or permissions, and never resets an organization's BOM. Package files do not establish installation, browser readiness or live financial capability.
 
