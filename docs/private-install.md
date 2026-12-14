@@ -1,6 +1,6 @@
 # Use FenceOS Assistant with ChatGPT or Claude
 
-Package guide: Assistant **0.3.4**, FenceOS setup **0.7.5**, optional Matrix / Cash Copilot setup **3.4**. Verify the installed versions before starting. Client documentation reviewed November 4, 2026; source compatibility is not proof of a fresh install or browser session.
+Package guide: Assistant **0.3.5**, FenceOS setup **0.7.5**, optional Matrix / Cash Copilot setup **3.4**. Verify the installed versions before starting. Client documentation reviewed November 4, 2026; source compatibility is not proof of a fresh install or browser session.
 
 For GitHub installation, choose the reviewed public commit carrying the versions above. OpenAI directory availability and Windows acceptance are separately qualified; this guide is not proof of either.
 
@@ -34,7 +34,7 @@ There is no verified universal ZIP installer for this browser assistant in ordin
 
 ## Install in Claude Cowork or Code
 
-Use a Claude plan/workspace that allows custom plugins. In Claude Desktop, open **Cowork** first, then **Customize → Plugins → Add → Add marketplace**. Enter [The-Fence-Company/fenceos-assistant](https://github.com/The-Fence-Company/fenceos-assistant), install **fenceos-assistant** from **fenceos**, and verify the installed versions. Start a new task with supported browser control, sign in yourself in that session and confirm the company. [Claude plugin overview](https://claude.com/docs/plugins/overview) and [using plugins in Claude](https://support.claude.com/en/articles/13837440-use-plugins-in-claude) describe these routes.
+Use a Claude plan/workspace that allows custom plugins. In Claude Desktop, open **Cowork** first, then **Customize → Plugins → Add → Add marketplace**. Enter [The-Fence-Company/fenceos-assistant](https://github.com/The-Fence-Company/fenceos-assistant), install **fenceos-assistant** from **fenceos**, and verify the installed versions. To add read-only Intelligence, open the plugin's **Connectors** tab and connect **FenceOS Intelligence** (see [Connect read-only Intelligence](#connect-read-only-intelligence)). Start a new task with supported browser control, sign in yourself in that session and confirm the company. [Claude plugin overview](https://claude.com/docs/plugins/overview) and [using plugins in Claude](https://support.claude.com/en/articles/13837440-use-plugins-in-claude) describe these routes.
 
 For existing Claude Code users, register the reviewed local marketplace folder or use the public repository after confirming its release version:
 
@@ -58,6 +58,8 @@ https://estimate.thefencecompany.com/api/mcp/fenceos-intelligence
 ```
 
 ### In Claude
+
+From Assistant 0.3.5 the Claude plugin declares this server. After installing **fenceos-assistant**, open the plugin, go to its **Connectors** tab and select **Connect** on **FenceOS Intelligence**, then continue from step 3. Installing the plugin does not connect it by itself. If the plugin is not installed, or the tab does not show it, add it by hand:
 
 1. Open **Customize → Connectors → Add custom connector** and enter the server URL.
 2. Use OAuth with **Claude's published identity / CIMD** where offered.
@@ -96,7 +98,7 @@ If installation or a call fails, send support your company name, the time and th
 
 When either skill starts, the assistant checks once whether a newer FenceOS Assistant has been published. It reads only the version number from the public plugin file on GitHub and sends nothing about you or your company. If a newer version is out, it tells you which version you have, which is available and how to update in your app, then keeps working unless you ask it to wait. If the check cannot run, it says nothing and carries on. It never installs an update without your yes.
 
-Use the supported marketplace update control, start a new session, and verify **Assistant 0.3.4 / setup 0.7.5 / finance 3.4** in the installed copy. A publisher records the actual public commit in the release receipt; only pin a Git route to that reviewed available commit. A local folder or copied skill does not acquire an update URL or automatic refresh: replace the complete reviewed folder/package through its supported route and retain the private checkpoint separately.
+Use the supported marketplace update control, start a new session, and verify **Assistant 0.3.5 / setup 0.7.5 / finance 3.4** in the installed copy. A publisher records the actual public commit in the release receipt; only pin a Git route to that reviewed available commit. A local folder or copied skill does not acquire an update URL or automatic refresh: replace the complete reviewed folder/package through its supported route and retain the private checkpoint separately.
 
 `fenceos-assistant.zip` contains the marketplace folder and both marketplace formats. Extract it before registering a local marketplace. `fenceos-assistant-plugin.zip` contains only the plugin, both manifests at the archive root and both skills, for clients that actually offer plugin upload. A GitHub source archive or a ZIP attached to chat is not evidence of installation.
 

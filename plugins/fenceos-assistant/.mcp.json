@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "fenceos-intelligence": {
+      "type": "http",
+      "url": "https://estimate.thefencecompany.com/api/mcp/fenceos-intelligence"
+    }
+  }
+}

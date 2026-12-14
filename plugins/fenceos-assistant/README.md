@@ -13,7 +13,7 @@ Open FenceOS in the controlled browser, sign in, and say: **"Help me get set up 
 
 It looks around first and asks before saving each batch. After saving, it reloads and reads the result back.
 
-Optional: admins can connect FenceOS Intelligence, read-only, for company figures and conversations.
+Optional: admins can connect FenceOS Intelligence, read-only, for company figures and conversations. In Claude, open this plugin's Connectors tab and select Connect on FenceOS Intelligence.
 
 ## Updates
 
